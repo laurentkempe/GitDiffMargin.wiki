@@ -1,4 +1,8 @@
-# External Diff tool configuration
+## Changing Git Diff Margin colors
+
+All colors are configurable through Visual Studio Tools / Options menu then Environment / Fonts and Colors and finally search for Git Diff Margin Addition / Modification / Removed
+
+## External Diff tool configuration
 
 In your .gitconfig for the repository or for your user you must have a [diff] with tool = and in the [difftool] a .exe,  $LOCAL and $REMOTE
 
